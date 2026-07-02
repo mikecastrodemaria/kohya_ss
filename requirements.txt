@@ -21,7 +21,7 @@ tensorboard==2.10.1 ; sys_platform != 'darwin'
 tensorboard==2.12.1 ; sys_platform == 'darwin'
 tk==0.1.0
 toml==0.10.2
-transformers==4.26.0
+transformers==5.3.0
 voluptuous==0.13.1
 wandb==0.15.0
 # for BLIP captioning
